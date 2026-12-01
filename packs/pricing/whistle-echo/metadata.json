@@ -1,0 +1,6 @@
+{
+  "name": "Whistle Clean Australia — Echo Selection",
+  "description": "Brand discovery, creative direction, and interactive Echo selection studio for Whistle Clean Australia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

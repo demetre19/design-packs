@@ -1,0 +1,6 @@
+{
+  "name": "Whistle Clean Australia — Echo Selection",
+  "description": "Discovery, creative direction, and interactive Echo selection screen for the Whistle Clean Australia website redesign.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

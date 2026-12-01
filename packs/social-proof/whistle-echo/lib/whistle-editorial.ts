@@ -1,0 +1,151 @@
+export interface ArchiveEntry {
+  id: string;
+  code: string;
+  title: string;
+  series: string;
+  category: 'Botanical Chemistry' | 'Workplace Wellbeing' | 'Clinical & Childcare' | 'Reforestation';
+  date: string;
+  season: 'Spring 2026' | 'Winter 2026' | 'Autumn 2026' | '2025 Archive';
+  readTime: string;
+  format: string;
+  author: string;
+  summary: string;
+  plateTone: string;
+}
+
+export const ARCHIVE_ENTRIES: ArchiveEntry[] = [
+  {
+    id: 'eucalyptus-cineole',
+    code: 'WC-01',
+    title: 'Essential Oils for Workplace Care: Why 90% Eucalyptus Outperforms Ammonia',
+    series: 'Natural Cleaning Guides',
+    category: 'Botanical Chemistry',
+    date: '14 Nov 2026',
+    season: 'Spring 2026',
+    readTime: '6 min read',
+    format: 'Formulation Monograph',
+    author: 'Ivan · Client Wellbeing Ambassador',
+    summary: 'How steam-distilled cineole lifts biofilm on shared timber desks without lingering synthetic VOCs.',
+    plateTone: '#E6F1EE',
+  },
+  {
+    id: 'castile-soap',
+    code: 'WC-02',
+    title: 'The Complete Guide to Castile Soap Across Office Kitchenettes',
+    series: 'Natural Cleaning Guides',
+    category: 'Botanical Chemistry',
+    date: '28 Oct 2026',
+    season: 'Spring 2026',
+    readTime: '5 min read',
+    format: 'Field Protocol',
+    author: 'Katrina · Operations Lead',
+    summary: 'Dilution ratios for olive-oil surfactants on stone benchtops, stainless sinks, and coffee stations.',
+    plateTone: '#DCEBE7',
+  },
+  {
+    id: 'iso-microfibre',
+    code: 'WC-03',
+    title: 'Four-Colour Microfibre Discipline in Inner-Melbourne Medical Clinics',
+    series: 'Clinical Notes',
+    category: 'Clinical & Childcare',
+    date: '09 Sep 2026',
+    season: 'Spring 2026',
+    readTime: '7 min read',
+    format: 'Compliance Spec',
+    author: 'Whistle Clean Clinical Team',
+    summary: 'Preventing cross-zone transfer between patient restrooms, triage desks, and consulting rooms.',
+    plateTone: '#E6F1EE',
+  },
+  {
+    id: 'ninety-day-checkin',
+    code: 'WC-04',
+    title: 'Inside Our 60–90 Day Wellbeing Check-In Ritual',
+    series: 'Operations Ledger',
+    category: 'Workplace Wellbeing',
+    date: '19 Aug 2026',
+    season: 'Winter 2026',
+    readTime: '4 min read',
+    format: 'Service Report',
+    author: 'Ivan · Client Wellbeing Ambassador',
+    summary: 'Why scheduled walkthroughs catch traffic-lane carpet wear months before a client has to email.',
+    plateTone: '#EDF5F3',
+  },
+  {
+    id: 'distilled-glazing',
+    code: 'WC-05',
+    title: 'Distilled Water & 000 PPM Glazing: Eliminating Melbourne Dust Film',
+    series: 'Natural Cleaning Guides',
+    category: 'Botanical Chemistry',
+    date: '03 Jul 2026',
+    season: 'Winter 2026',
+    readTime: '5 min read',
+    format: 'Technical Note',
+    author: 'South Melbourne Glazing Crew',
+    summary: 'Why de-ionised pure water dries completely clear on floor-to-ceiling Southbank partitions.',
+    plateTone: '#E6F1EE',
+  },
+  {
+    id: 'childcare-nap-mats',
+    code: 'WC-06',
+    title: 'Earth-Safe Sanitisation for Early Learning Cots, Mats & Timber Toys',
+    series: 'Clinical Notes',
+    category: 'Clinical & Childcare',
+    date: '12 May 2026',
+    season: 'Autumn 2026',
+    readTime: '6 min read',
+    format: 'Safety Dossier',
+    author: 'Katrina · Operations Lead',
+    summary: 'Replacing harsh bleach sprays with biodegradable plant surfactants safe for crawling infants.',
+    plateTone: '#DCEBE7',
+  },
+  {
+    id: 'tree-nation-18k',
+    code: 'WC-07',
+    title: '18,200 Trees Planted: Auditing 12.95 Hectares Across 11 Countries',
+    series: 'Sustainability Ledger',
+    category: 'Reforestation',
+    date: '22 Apr 2026',
+    season: 'Autumn 2026',
+    readTime: '5 min read',
+    format: 'Impact Ledger',
+    author: 'Whistle Clean Sustainability Desk',
+    summary: 'How linking one verified tree to every cleaning visit turns routine office upkeep into reforestation.',
+    plateTone: '#166F64',
+  },
+  {
+    id: 'hydrogen-peroxide',
+    code: 'WC-08',
+    title: 'Hydrogen Peroxide 3% for Grout & Tile Restoration Without Bleach Fumes',
+    series: 'Natural Cleaning Guides',
+    category: 'Botanical Chemistry',
+    date: '18 Nov 2025',
+    season: '2025 Archive',
+    readTime: '4 min read',
+    format: 'Formulation Monograph',
+    author: 'Truganina Training Studio',
+    summary: 'Oxygenating porous bathroom grout back to bright neutral without chlorine off-gassing.',
+    plateTone: '#EDF5F3',
+  },
+  {
+    id: 'vinegar-stone-caution',
+    code: 'WC-09',
+    title: 'Cleaning Vinegar: Where Acetic Acid Belongs—and Where It Etches Stone',
+    series: 'Natural Cleaning Guides',
+    category: 'Botanical Chemistry',
+    date: '04 Sep 2025',
+    season: '2025 Archive',
+    readTime: '5 min read',
+    format: 'Technical Note',
+    author: 'Truganina Training Studio',
+    summary: 'Protecting marble reception counters and terrazzo lobbies by pairing pH-neutral castile instead of vinegar.',
+    plateTone: '#E6F1EE',
+  },
+];
+
+export const ARTICLE_PARAGRAPHS = [
+  'Walk into a Southbank studio at 7:50 a.m., ten minutes before the first designer unlocks their monitor, and the room announces its care before a single light switch is touched. The air carries a faint, brisk note of steamed Australian eucalyptus rather than chlorinated bleach; the glass partitions catch morning light without milky streaks; the shared oak table feels cool and dry beneath the palm.',
+  'Since 2014, Whistle Clean Australia has built its Melbourne practice around a straightforward refusal: workplaces do not need harsh petrochemical aerosols to achieve clinical-grade hygiene. By formulating daily routines around 90% eucalyptus-oil biodegradable solutions, olive-castile surfactants, and de-ionised 000 PPM water, our crews remove soil and biofilm rather than masking odours behind synthetic fragrance.',
+  'Equally decisive is physical separation. Every trolley leaving our Truganina depot carries four colour-coded microfibre zones—red reserved strictly for restrooms, blue for workstations and internal glazing, green for kitchenettes and early learning rooms, and gold for medical consultation suites. No cloth ever crosses a boundary, and every load returns for thermal laundering.',
+  'Yet chemistry and hardware only perform when the human relationship stays intact. Across Melbourne offices, facilities managers repeatedly name three failures in conventional contractors: erratic communication (30%), unreliable attendance (25%), and zero proactive follow-through (20%). Assigning permanent, police-checked cleaners paired with 60–90 day Wellbeing Ambassador check-ins solves all three before friction begins.',
+  'Finally, accountability extends beyond the front door. Operating with zero lock-in contracts keeps our standards sharp every week—we stay because your space feels visibly calmer, never because of a termination clause. And with every single visit, one verified tree is planted through Tree-Nation, turning 18,200+ routine Melbourne cleans into 12.95 hectares of restored canopy.',
+];
